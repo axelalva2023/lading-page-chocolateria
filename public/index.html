@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
+    <link rel="stylesheet" href="./css/estilos.css">
+    <title>Chocolateria | Online</title>
+</head>
+<body>
+    <header>
+        <a href="#hero"><img src="./img/logo.jpg" alt="logo-pagina"></a>
+        <input type="checkbox" id="botonMenu" name="botonMenu" class="menuCss">
+        <label for="botonMenu" class="menuCss" id="boton-abrir"><i class="fa-solid fa-bars-staggered"></i></label>
+        <nav class="menu-navegacion">
+            <ul>
+                <li><label for="botonMenu" class="menuCss" id="boton-cerrar"><i class="fa-solid fa-x"></i></label></li>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <h1 id="titulo"></h1>
+            <a href="#contacto">REGISTRESE YA!</a>
+        </section>
+        <section class="nosotros" id="nosotros">
+            <div>
+                <img src="./img/nosotros.jpg" alt="foto-seccion-nosotros">
+            </div>
+            <div class="texto">
+                <h2>Nosotros:</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat itaque, error aliquid libero deserunt exercitationem minus aperiam quia, dicta totam praesentium sint hic ullam in temporibus quis laudantium, laboriosam assumenda.</p>
+            </div>
+        </section>
+        <section class="servicios" id="servicios">
+            <div>
+                <img src="./img/servicios.jpg" alt="foto-seccion-servicios">
+            </div>
+            <div class="texto">
+                <h2>Servicios:</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat itaque, error aliquid libero deserunt exercitationem minus aperiam quia, dicta totam praesentium sint hic ullam in temporibus quis laudantium, laboriosam assumenda.</p>
+            </div>
+        </section>
+        <section class="testimonios" id="testimonios">
+            <h3 class="separador">TESTIMONIOS:</h3>
+            <div class="contenedor-global-testimonios">
+                <div>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim nobis qui magni eos sequi, nihil ad ex dolorum! Suscipit esse ea dolor dolorum molestiae voluptatem sed? Quas ipsa consectetur eius!</p>
+                    <h3 class="nombre">Jose manuel</h3>
+                    <img src="./img/testimonio1.webp" alt="foto-testimonio">
+                </div>
+                <div>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim nobis qui magni eos sequi, nihil ad ex dolorum! Suscipit esse ea dolor dolorum molestiae voluptatem sed? Quas ipsa consectetur eius!</p>
+                    <h3 class="nombre">Maria griselda</h3>
+                    <img src="./img/testimonio2.webp" alt="foto-testimonio">
+                </div>
+                <div>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim nobis qui magni eos sequi, nihil ad ex dolorum! Suscipit esse ea dolor dolorum molestiae voluptatem sed? Quas ipsa consectetur eius!</p>
+                    <h3 class="nombre">Maxi Salas</h3>
+                    <img src="./img/testimonio3.webp" alt="foto-testimonio">
+                </div>
+            </div>
+        </section>
+        <section class="contacto" id="contacto">
+            <h3 class="separador">CONTACTO:</h3>
+            <div class="contenedor-global-contacto">
+                <div>
+                    <form id="formulario" class="modo-claro">
+                        <h3>Registrarse:</h3>
+                        <div>
+                            <label for="nombre">Ingrese su nombre:</label><input type="text" id="nombre" name="nombre" placeholder="Pepito">
+                        </div>
+                        <div>
+                            <label for="apellido">Ingrese su apellido:</label><input type="text" id="apellido" name="apellido" placeholder="Cascardo">
+                        </div>
+                        <div>
+                            <label for="correo">Ingrese su correo:</label><input type="email" name="correo" id="correo" placeholder="pepito@gmail.com">
+                        </div>
+                        <div>
+                            <label for="producto">Seleccione un producto:</label><select name="producto" id="producto">
+                                <option value="Bebidas">Bebidas</option>
+                                <option value="Verduleria">Verduleria</option>
+                                <option value="Electronica">Electronica</option>
+                            </select>
+                        </div>
+                        <div>
+                            <input type="submit" value="Enviar datos">
+                            <input type="button" value="Modo oscuro" id="botonModo">
+                        </div>
+                    </form>
+                </div>
+                <div>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d820.8705989107793!2d-58.382421052749066!3d-34.61724793325133!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb4a694ab7c1%3A0x576643d06c9ed774!2sEl%20rancherito!5e0!3m2!1ses-419!2sar!4v1764795609459!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#hero"><img src="./img/logo.jpg" alt="logo-pagina"></a>
+        <div>
+            <ul>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+        <p>Todos los derechos reservados &copy; 2026</p>
+    </footer>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
