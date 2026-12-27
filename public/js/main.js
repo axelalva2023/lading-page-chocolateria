@@ -38,13 +38,14 @@ form.addEventListener("submit", (e) =>{
         producto: inputProducto.value
     }
     
-    fetch("http://localhost:3000/formulario", {
+    fetch("https://lading-page-chocolateria.onrender.com/formulario", {
             method: "POST",
             headers:{
                 "Content-Type": "application/json"
             },
             body: JSON.stringify(datos)
         });
+
         form.reset();
 })
 
